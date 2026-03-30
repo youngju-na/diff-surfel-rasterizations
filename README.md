@@ -1,27 +1,25 @@
 # diff-surfel-rasterizations
 
-This repository contains differentiable 2D Gaussian surfel rasterization kernels used in [GLINT](https://youngju-na.github.io/GLINT).
+This repository contains differentiable 2D Gaussian surfel rasterization kernels used in [GLINT: Modeling Scene-Scale Transparency via Gaussian Radiance Transport](https://youngju-na.github.io/GLINT) (CVPR 2026).
 
-## Origins & Credits
-
-This code is originally from [xbillowy/diff-surfel-rasterizations](https://github.com/xbillowy/diff-surfel-rasterizations), which was developed for [**EnvGS: Modeling View-Dependent Appearance with Environment Gaussian**](https://github.com/zju3dv/EnvGS).
-
-We have modified the rasterization kernels to support GLINT's transparency and transmission rendering pipeline.
+This code is forked from [xbillowy/diff-surfel-rasterizations](https://github.com/xbillowy/diff-surfel-rasterizations), originally developed for [**EnvGS: Modeling View-Dependent Appearance with Environment Gaussian**](https://github.com/zju3dv/EnvGS).
 
 ## Contents
 
-- `diff-surfel-rasterization/` — Original 2DGS rasterization engine, from [hbb1/diff-surfel-rasterization](https://github.com/hbb1/diff-surfel-rasterization)
-- `diff-surfel-rasterization-wet/` — EnvGS-style wet rasterization (modified for GLINT)
-- `diff-surfel-rasterization-wet-ch06/` — Wet rasterization with 6-channel output (modified for GLINT)
-- `diff-surfel-rasterization-wet-ch08/` — Wet rasterization with 8-channel output (modified for GLINT)
+| Directory | Status | Description |
+|-----------|--------|-------------|
+| `diff-surfel-rasterization/` | Unmodified | Original 2DGS rasterizer from [hbb1/diff-surfel-rasterization](https://github.com/hbb1/diff-surfel-rasterization) |
+| `diff-surfel-rasterization-wet/` | Unmodified | EnvGS wet rasterization from [xbillowy/diff-surfel-rasterizations](https://github.com/xbillowy/diff-surfel-rasterizations) |
+| `diff-surfel-rasterization-wet-ch06/` | **Modified for GLINT** | 6-channel wet rasterization |
+| `diff-surfel-rasterization-wet-ch08/` | **Modified for GLINT** | 8-channel wet rasterization |
 
 ## Installation
 
 ```bash
 pip install \
-  diff-surfel-rasterization-wet \
-  diff-surfel-rasterization-wet-ch06 \
-  diff-surfel-rasterization-wet-ch08
+  submodules/diff-surfel-rasterizations/diff-surfel-rasterization-wet \
+  submodules/diff-surfel-rasterizations/diff-surfel-rasterization-wet-ch06 \
+  submodules/diff-surfel-rasterizations/diff-surfel-rasterization-wet-ch08
 ```
 
 ## Citation
